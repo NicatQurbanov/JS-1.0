@@ -7,9 +7,8 @@ const date = new Date()
 const data = [name, surname, dateOfBirth];
 
 btn.addEventListener('click', () => {
- data.forEach(input => {
-  if (input.value) {
+  if (name.value && surname.value && dateOfBirth.value) {
     let age = date.getFullYear() - dateOfBirth.value;
     output.innerText = `${name.value} ${surname.value}'s current age is: ${age}`;
     data.forEach(input => input.value = null)
-  }})})
+  }})
